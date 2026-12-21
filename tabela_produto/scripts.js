@@ -1,12 +1,3 @@
-(function redirectIfNotLoggedIn() {
-    const isLoggedIn = localStorage.getItem('isLoggedIn');
-
-    if (!isLoggedIn || isLoggedIn !== 'true') {
-        // Redireciona para a página de login
-        window.location.href = '../index.html';
-    }
-})();
-
 const dataUrl = './sgf_produto.json';
 let tableData = [];
 let currentPage = 1;
